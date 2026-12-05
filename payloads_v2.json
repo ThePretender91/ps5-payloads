@@ -2,7 +2,7 @@
   "name": "My PS5 Payloads",
   "payloads": [
     {
-      "id": "kstuff-ng",
+      "id": "kstuff-ng-test",
       "name": "kstuff-ng TEST",
       "filename": "kstuff-ng_v1.04.elf",
       "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.04/kstuff.elf",
